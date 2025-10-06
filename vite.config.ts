@@ -6,7 +6,10 @@ export default defineConfig({
   plugins: [
     preact({
       babel: {
-        plugins: [["@babel/plugin-proposal-decorators", { version: "2023-11" }]],
+        plugins: [
+          ["@babel/plugin-transform-typescript", { isTSX: true }],
+          ["@babel/plugin-proposal-decorators", { version: "2023-11" }],
+        ],
       },
     }),
   ],

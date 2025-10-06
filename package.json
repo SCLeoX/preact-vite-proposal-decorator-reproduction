@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^7.28.0",
+    "@babel/plugin-transform-typescript": "^7.28.0",
     "@preact/preset-vite": "^2.10.2",
     "@types/node": "^24.6.0",
     "typescript": "~5.9.3",

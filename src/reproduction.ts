@@ -23,3 +23,13 @@ export function reproduction() {
 
   console.info("Was initializer called?:", initializerWasCalled);
 }
+
+export function reproduction2() {
+  class C {
+    constructor(public someValue: number) {}
+    public valueString = this.someValue.toFixed(2);
+  }
+
+  const c = new C(100);
+  console.info("cString", c.valueString);
+}
